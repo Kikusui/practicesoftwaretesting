@@ -1,0 +1,23 @@
+{
+  "name": "practicesoftwaretesting",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test" : "npx playwright test"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Kikusui/practicesoftwaretesting.git"
+  },
+  "keywords": [],
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/Kikusui/practicesoftwaretesting/issues"
+  },
+  "homepage": "https://github.com/Kikusui/practicesoftwaretesting#readme",
+  "devDependencies": {
+    "@playwright/test": "^1.66.0",
+    "@types/node": "^26.6.12"
+  }
+}
