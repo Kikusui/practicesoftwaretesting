@@ -17,6 +17,6 @@ npx playwright install
 
 ```bash
 npm test                                # all tests in all browsers
-npx playwright test                     # Chromium only
+npx playwright test --project=chromium                     # Chromium only
 npx playwright show-report              # open the last HTML report
 ```
